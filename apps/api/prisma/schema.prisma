@@ -1,0 +1,230 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  admin_renfort
+  gerant
+  manager
+  extra
+}
+
+enum DemandeStatut {
+  nouvelle
+  rapprochee
+  validee
+  rejetee
+}
+
+enum MissionStatut {
+  ouverte
+  pourvue
+  annulee
+  terminee
+}
+
+enum CandidatureStatut {
+  envoyee
+  vue
+  shortlist
+  confirmee
+  refusee
+  annulee
+}
+
+model EtablissementRef {
+  id            String         @id @default(uuid())
+  siret         String         @unique
+  raisonSociale String
+  enseigne      String?
+  type          String?
+  adresse       String?
+  codePostal    String?
+  ville         String?
+  email         String?
+  telephone     String?
+  dateCreation  DateTime?
+  etablissement Etablissement?
+}
+
+model DemandeAcces {
+  id                 String        @id @default(uuid())
+  idFormulaire       String?       @unique
+  horodatage         DateTime      @default(now())
+  nomContact         String
+  fonction           String?
+  email              String
+  telephone          String?
+  etablissementSaisi String
+  siretSaisi         String?
+  ville              String?
+  besoin             String?
+  nbExtrasMois       Int?
+  statut             DemandeStatut @default(nouvelle)
+  createdAt          DateTime      @default(now())
+}
+
+model Etablissement {
+  id        String           @id @default(uuid())
+  refId     String           @unique
+  ref       EtablissementRef @relation(fields: [refId], references: [id])
+  formule   String           @default("standard")
+  statut    String           @default("actif")
+  createdAt DateTime         @default(now())
+  users     User[]
+  services  Service[]
+  missions  Mission[]
+}
+
+model User {
+  id              String         @id @default(uuid())
+  email           String         @unique
+  passwordHash    String?
+  role            Role
+  permissions     String[]
+  etablissementId String?
+  etablissement   Etablissement? @relation(fields: [etablissementId], references: [id])
+  services        UserService[]
+  accessCodes     AccessCode[]
+  otpCodes        OtpCode[]
+  refreshTokens   RefreshToken[]
+  missions        Mission[]
+  extra           Extra?
+  createdAt       DateTime       @default(now())
+
+  @@index([etablissementId])
+}
+
+model AccessCode {
+  id        String    @id @default(uuid())
+  codeHash  String    @unique
+  userId    String
+  user      User      @relation(fields: [userId], references: [id])
+  expiresAt DateTime
+  usedAt    DateTime?
+}
+
+model OtpCode {
+  id           String   @id @default(uuid())
+  userId       String
+  user         User     @relation(fields: [userId], references: [id])
+  codeHash     String
+  expiresAt    DateTime
+  attempts     Int      @default(0)
+  purpose      String   @default("login")
+  accessCodeId String?
+
+  @@index([userId, purpose])
+}
+
+model RefreshToken {
+  id        String    @id @default(uuid())
+  userId    String
+  user      User      @relation(fields: [userId], references: [id])
+  tokenHash String    @unique
+  expiresAt DateTime
+  revokedAt DateTime?
+  createdAt DateTime  @default(now())
+
+  @@index([userId])
+}
+
+model Service {
+  id              String        @id @default(uuid())
+  nom             String
+  etablissementId String
+  etablissement   Etablissement @relation(fields: [etablissementId], references: [id])
+  users           UserService[]
+  missions        Mission[]
+
+  @@unique([etablissementId, nom])
+}
+
+model UserService {
+  userId    String
+  serviceId String
+  user      User    @relation(fields: [userId], references: [id])
+  service   Service @relation(fields: [serviceId], references: [id])
+
+  @@id([userId, serviceId])
+}
+
+model Extra {
+  id             String          @id @default(uuid())
+  prenom         String
+  nom            String
+  email          String          @unique
+  telephone      String?
+  postes         String[]
+  experience     Int             @default(0)
+  ville          String?
+  rayonKm        Int             @default(10)
+  candidatures   Candidature[]
+  disponibilites Disponibilite[]
+  userId         String?         @unique
+  user           User?           @relation(fields: [userId], references: [id])
+  dateNaissance  DateTime?
+  consentementAt DateTime?
+  emailVerifieAt DateTime?
+  statut         String          @default("actif")
+}
+
+model Mission {
+  id              String        @id @default(uuid())
+  etablissementId String
+  etablissement   Etablissement @relation(fields: [etablissementId], references: [id])
+  serviceId       String
+  service         Service       @relation(fields: [serviceId], references: [id])
+  createdById     String
+  createdBy       User          @relation(fields: [createdById], references: [id])
+  poste           String
+  startAt         DateTime
+  endAt           DateTime
+  tauxHoraire     Decimal       @db.Decimal(6, 2)
+  nbPostes        Int           @default(1)
+  description     String?
+  statut          MissionStatut @default(ouverte)
+  urgente         Boolean       @default(false)
+  createdAt       DateTime      @default(now())
+  candidatures    Candidature[]
+
+  @@index([etablissementId, statut])
+  @@index([startAt])
+}
+
+model Candidature {
+  id        String            @id @default(uuid())
+  missionId String
+  mission   Mission           @relation(fields: [missionId], references: [id])
+  extraId   String
+  extra     Extra             @relation(fields: [extraId], references: [id])
+  statut    CandidatureStatut @default(envoyee)
+  createdAt DateTime          @default(now())
+
+  @@unique([missionId, extraId])
+  @@index([missionId, statut])
+}
+
+model AuditLog {
+  id        String   @id @default(uuid())
+  userId    String?
+  action    String
+  resource  String?
+  createdAt DateTime @default(now())
+}
+
+model Disponibilite {
+  id      String @id @default(uuid())
+  extraId String
+  extra   Extra  @relation(fields: [extraId], references: [id])
+  jour    String
+  debut   String
+  fin     String
+
+  @@index([extraId])
+}
