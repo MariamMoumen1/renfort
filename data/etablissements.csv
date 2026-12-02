@@ -1,0 +1,123 @@
+siret;raison_sociale;enseigne;type;adresse;code_postal;ville;email;telephone;date_creation
+29014767976438;SAS LA TABLE DES HALLES;La Table des Halles;Brasserie;30 rue Garibaldi;69130;Écully;contact@latabledeshall.test;04 76 24 46 96;2022-08-17
+37098593174612;SAS LE GRAND HÔTEL LUMIÈRE;Le Grand Hôtel Lumière;Bar;12 rue de la République;69330;Meyzieu;contact@legrandhôtellu.test;04 74 73 24 22;2000-09-05
+11426265511047;SAS LE PLATANE SUD;Le Platane Sud;Traiteur;93 rue Victor Hugo;69120;Vaulx-en-Velin;contact@leplatanesud.test;04 74 23 26 21;1996-07-15
+29270653794738;SAS LA TERRASSE DES HALLES;La Terrasse des Halles;Café-restaurant;62 avenue Jean Jaurès;69120;Vaulx-en-Velin;contact@laterrassedesh.test;04 77 34 57 96;2021-08-15
+64835030564139;SAS CHEZ PAULETTE SAINT-JEAN;Chez Paulette Saint-Jean;Hôtel;81 cours Lafayette;69300;Caluire-et-Cuire;contact@chezpaulettesa.test;04 77 60 92 68;1994-05-05
+73872148951343;SAS L'AUBERGE SAINT-JEAN;L'Auberge Saint-Jean;Bar;51 rue Mercière;69600;Oullins;contact@laubergesaint.test;04 70 15 41 70;2024-02-15
+84219933083301;SAS LA BRIOCHE DE BELLECOUR;La Brioche de Bellecour;Hôtel;106 rue Garibaldi;69200;Vénissieux;contact@labriochedebel.test;04 77 22 97 27;1985-09-06
+64005242786801;SAS LA TABLE DU PORT;La Table du Port;Traiteur;20 quai Rambaud;69800;Saint-Priest;;04 72 79 14 57;2022-09-05
+43289861434103;SAS LE BOUCHON;Le Bouchon;Restaurant;108 grande rue de la Croix-Rousse;69800;Saint-Priest;contact@lebouchon.test;04 79 68 18 24;2016-10-18
+65423511615594;SAS LE COMPTOIR DES HALLES;Le Comptoir des Halles;Traiteur;12 quai Rambaud;69800;Saint-Priest;contact@lecomptoirdesh.test;04 77 78 25 58;1990-09-10
+23120387509977;SAS LE COMPTOIR DES TERREAUX;Le Comptoir des Terreaux;Restaurant;5 rue de la République;69700;Givors;contact@lecomptoirdest.test;04 78 80 62 11;1986-09-24
+85239868000257;SAS LA MARMITE DU PARC;La Marmite du Parc;Café-restaurant;133 rue du Bœuf;69100;Villeurbanne;contact@lamarmitedupar.test;04 72 87 75 27;2005-10-11
+14846564823662;SAS LE BELVÉDÈRE DU PARC;Le Belvédère du Parc;Bar;158 rue Paul Bert;69100;LYON;contact@lebelvédèredup.test;04 74 61 80 10;2004-05-07
+66687002176591;SAS LA TABLE DU PORT;La Table du Port;Brasserie;136 rue de la République;69330;Meyzieu;contact@latableduport.test;04 73 37 98 82;2015-05-02
+86926179640537;SAS LA MARMITE LUMIÈRE;La Marmite Lumière;Restaurant gastronomique;114 cours Lafayette;69600;Oullins;contact@lamarmitelumiè.test;04 75 22 97 57;2019-11-12
+84789611836736;SAS LA COCOTTE & CO;La Cocotte & Co;Bar;87 boulevard des Brotteaux;69120;Vaulx-en-Velin;contact@lacocotteco.test;0478.12.34.56;2005-07-11
+45650609835841;SAS LE GALET DES HALLES;Le Galet des Halles;Brasserie;99 cours Émile Zola;69008;Lyon;contact@legaletdeshall.test;04 78 45 89 97;2024-02-05
+08668826343517;SAS LA TERRASSE SAINT-JEAN;La Terrasse Saint-Jean;Traiteur;95 quai Saint-Antoine;69200;Vénissieux;contact@laterrassesain.test;04 78 34 16 44;2009-11-20
+60685361530515;SAS LA MARMITE;La Marmite;Restaurant gastronomique;38 rue Mercière;6900;Vénissieux;contact@lamarmite.test;04 70 46 70 99;1993-12-16
+49818299229959;SAS LA TERRASSE LUMIÈRE;La Terrasse Lumière;Traiteur;11 boulevard des Brotteaux;69700;Givors;contact@laterrasselumi.test;04 70 20 15 92;2021-05-21
+77360260647468;SAS CHEZ PAULETTE DES TERREAUX;Chez Paulette des Terreaux;Hôtel;170 quai Rambaud;69250;Neuville-sur-Saône;contact@chezpaulettede.test;04 77 29 34 47;1998-01-19
+47382997376311;SAS CHEZ MARCEL D'AINAY;Chez Marcel d'Ainay;Brasserie;169 place des Terreaux;69130;Écully;contact@chezmarceldain.test;04 75 64 62 69;1988-11-21
+96816453521818;SAS LE PLATANE DES TERREAUX;Le Platane des Terreaux;Brasserie;131 cours Lafayette;69330;Meyzieu;contact@leplatanedeste.test;04 75 54 92 28;2000-02-05
+51820377889255;SAS L'AUBERGE DU PORT;L'Auberge du Port;Restaurant;73 place des Terreaux;69300;Caluire-et-Cuire;contact@laubergeduport.test;04 76 53 96 86;1988-11-21
+10143888993756;SAS LA TRABOULE DES TERREAUX;La Traboule des Terreaux;Café-restaurant;119 rue Victor Hugo;69700;Givors;contact@latrabouledest.test;04 79 98 74 29;2007-01-16
+43039117182278;SAS LE GRAND HÔTEL DU PARC;Le Grand Hôtel du Parc;Restaurant;43 avenue Jean Jaurès;69800;Saint-Priest;contact@legrandhôteldu.test;04 78 87 64 37;2019-12-23
+48687403450541;SAS LA TABLE DU PARC;La Table du Parc;Hôtel;95 place des Terreaux;69250;Neuville-sur-Saône;contact@latableduparc.test;04 76 66 59 53;1996-08-23
+88675339636057;SAS LA MARMITE DU PARC;La Marmite du Parc;Restaurant gastronomique;98 place des Terreaux;69160;Tassin-la-Demi-Lune;contact@lamarmitedupar.test;04 72 73 14 26;2017-10-11
+04786863375243;SAS  LE PLATANE;Le Platane;Bouchon lyonnais;29 rue de la République;69600;Oullins;contact@leplatane.test;04 76 88 12 40;1998-02-04
+10341316475255;SAS LE PETIT ZINC D'AINAY;Le Petit Zinc d'Ainay;Bar;54 grande rue de la Croix-Rousse;69330;Meyzieu;contact@lepetitzincdai.test;04 74 99 97 92;1989-10-21
+28258673622660;SAS LE PLATANE GOURMAND;Le Platane Gourmand;Bouchon lyonnais;158 cours Lafayette;69700;Givors;contact@leplatanegourm.test;04 77 85 64 59;1985-12-07
+66587603669096;SAS LE CANUT DU PORT;Le Canut du Port;Bouchon lyonnais;123 rue de la République;69400;Villefranche-sur-Saône;contact@@bouchon.test;04 75 48 59 63;2019-12-24
+71928565431027;SAS LA MARMITE DU PARC;La Marmite du Parc;Restaurant gastronomique;133 place des Terreaux;69700;Givors;contact@lamarmitedupar.test;04 78 25 43 43;31/12/2010
+19693792374740;SAS CHEZ PAULETTE DES HALLES;Chez Paulette des Halles;Bouchon lyonnais;120 avenue Jean Jaurès;69250;Neuville-sur-Saône;contact@chezpaulettede.test;04 78 30 19 66;2007-10-10
+43321819600133;SAS LE COMPTOIR SUD;Le Comptoir Sud;Brasserie;130 rue Paul Bert;69700;Givors;contact@lecomptoirsud.test;04 70 81 35 93;2019-07-08
+70054119986798;SAS LE BISTROT SAINT-JEAN;Le Bistrot Saint-Jean;Brasserie;11 rue du Bœuf;69160;Tassin-la-Demi-Lune;contact@lebistrotsaint.test;12;2023-08-17
+93785477725228;SAS LE PLATANE DES TERREAUX;Le Platane des Terreaux;Bar;126 rue Mercière;69200;Vénissieux;contact@leplatanedeste.test;04 78 92 17 77;1987-02-27
+85685574443135;SAS LA BRASSERIE GOURMAND;La Brasserie Gourmand;Bar;31 quai Rambaud;69500;Bron;contact@labrasseriegou.test;04 78 98 33 34;1998-12-16
+46706562729806;SAS LA BRASSERIE D'AINAY;La Brasserie d'Ainay;Hôtel;152 rue Paul Bert;69160;Tassin-la-Demi-Lune;contact@labrasseriedai.test;04 70 20 92 64;1993-08-06
+21020539502402;SAS LA BRIOCHE DE BELLECOUR;La Brioche de Bellecour;Bouchon lyonnais;108 cours Émile Zola;69300;Caluire-et-Cuire;contact@labriochedebel.test;04 71 18 70 67;2008-09-19
+49649909133412;SAS L'AUBERGE SAINT-JEAN;L'Auberge Saint-Jean;Café-restaurant;62 rue Mercière;69160;Tassin-la-Demi-Lune;contact@laubergesaint.test;04 78 19 30 10;2011-08-23
+78872874315274;SAS LA TRABOULE DE BELLECOUR;La Traboule de Bellecour;Brasserie;48 rue de la République;69120;Vaulx-en-Velin;contact@latrabouledebe.test;04 75 47 82 96;1997-03-20
+53462475107991;SAS L'ATELIER D'AINAY;L'Atelier d'Ainay ;Bar;19 cours Émile Zola;69600;Oullins;contact@latelierdainay.test;04 73 74 43 26;2007-02-08
+02503926142939;SAS LA BRIOCHE & CO;La Brioche & Co;Traiteur;100 grande rue de la Croix-Rousse;69100;Villeurbanne;contact@labriocheco.test;04 78 52 59 27;1990-09-24
+93982807374167;SAS LA MARMITE DU PORT;La Marmite du Port;Café-restaurant;36 grande rue de la Croix-Rousse;69250;Neuville-sur-Saône;contact@lamarmitedupor.test;04 74 40 42 94;1994-12-14
+94808313678377;SAS LA TRABOULE DE BELLECOUR;La Traboule de Bellecour;Traiteur;115 rue Victor Hugo;69130;Écully;contact@latrabouledebe.test;04 70 21 47 38;2010-12-08
+37556464170805;SAS LA COCOTTE DU PARC;La Cocotte du Parc;Traiteur;58 grande rue de la Croix-Rousse;69002;Lyon;contact@lacocottedupar.test;04 70 13 41 35;1986-10-05
+72896230913075;SAS LA TABLE & CO;La Table & Co;Hôtel;108 rue Mercière;69700;Givors;contact@latableco.test;04 76 98 36 62;2017-10-16
+90847007661771;SAS CHEZ MARCEL D'AINAY;Chez Marcel d'Ainay;Restaurant gastronomique;21 rue Garibaldi;69100;Villeurbanne;contact@chezmarceldain.test;04 79 28 18 26;2002-10-21
+18255371478596;SAS LE BOUCHON & CO;Le Bouchon & Co;Traiteur;157 place des Terreaux;69200;Vénissieux;contact@lebouchonco.test;04 79 24 54 55;2014-10-06
+87026217459615;SAS L'AUBERGE DU PORT;L'Auberge du Port;Brasserie;173 boulevard des Brotteaux;69330;villeurbanne;contact@laubergeduport.test;04 78 58 50 90;2016-09-02
+54516808760385;SAS L'AUBERGE DU PORT;L'Auberge du Port;Restaurant;160 rue Victor Hugo;69600;Oullins;contact@laubergeduport.test;04 77 90 66 16;1998-05-18
+86449251925462;SAS LA TRABOULE DU PORT;La Traboule du Port;Brasserie;153 quai Rambaud;69130;Écully;contact@latrabouledupo.test;04 71 49 81 58;2006-03-22
+50542357332214;SAS LE GALET GOURMAND;Le Galet Gourmand;Brasserie;26 cours Émile Zola;69400;Villefranche-sur-Saône;contact@legaletgourman.test;04 78 77 14 94;2006-10-05
+19374529912419;SAS LA BRASSERIE LUMIÈRE;La Brasserie Lumière;Bouchon lyonnais;7 avenue Jean Jaurès;69200;Vénissieux;contact@labrasserielum.test;04 79 96 58 60;1997-02-19
+43671369594406;SAS L'ATELIER SAINT-JEAN;L'Atelier Saint-Jean;Café-restaurant;71 rue de la République;69700;Givors;contact@lateliersaint.test;04 79 97 16 87;2016-05-25
+21277997995527;SAS CHEZ PAULETTE & CO;Chez Paulette & Co;Hôtel;18 rue du Bœuf;69500;Bron;contact@chezpauletteco.test;04 77 90 48 45;2022-01-12
+17139005329318;SAS L'ATELIER D'AINAY;L'Atelier d'Ainay;Café-restaurant;54 rue Paul Bert;69004;Lyon;contact@latelierdainay.test;04 73 52 28 86;1985-05-28
+58771753556093;SAS LE BISTROT DE BELLECOUR;Le Bistrot de Bellecour;Bar;38 rue de la République;69700;Givors;contact@lebistrotdebel.test;04 74 80 84 84;2011-05-05
+98327315851493;SAS LA MARMITE DU PORT;La Marmite du Port;Traiteur;110 boulevard des Brotteaux;69500;Bron;contact@lamarmitedupor.test;04 78 89 88 96;2020-01-20
+63201632870831;SAS LA COCOTTE SAINT-JEAN;La Cocotte Saint-Jean;Hôtel;117 rue Mercière;69600;Oullins;contact@lacocottesaint.test;04 77 95 77 81;2023-06-25
+74517123685160;SAS CHEZ PAULETTE DE BELLECOUR;Chez Paulette de Bellecour;Traiteur;68 cours Émile Zola;69160;Tassin-la-Demi-Lune;contact@chezpaulettede.test;04 71 68 57 96;2001-10-13
+513 338 726 24731;SAS LA TABLE DES TERREAUX;La Table des Terreaux;Brasserie;114 rue Victor Hugo;69700;Givors;contact@latabledesterr.test;04 78 22 16 93;2019-01-03
+15819956046618;SAS LE GRAND HÔTEL;Le Grand Hôtel;Café-restaurant;63 rue Paul Bert;69160;Tassin-la-Demi-Lune;contact@legrandhôtel.test;04 78 31 97 58;1995-03-09
+16169284511544;SAS CHEZ MARCEL DE BELLECOUR;Chez Marcel de Bellecour;Bar;115 rue Paul Bert;69800;Saint-Priest;contact@chezmarceldebe.test;04 76 31 98 66;2007-08-02
+73375433036541;SAS LA COCOTTE;La Cocotte;Brasserie;72 rue Garibaldi;69250;Neuville-sur-Saône;contact@lacocotte.test;04 78 61 96 78;2006-01-04
+25881537147321;SAS LA MARMITE DES TERREAUX;La Marmite des Terreaux;Bar;13 avenue Jean Jaurès;69400;Villefranche-sur-Saône;contact@lamarmitedeste.test;04 76 88 63 41;1995-06-19
+56924593752654;SAS LA TRABOULE SAINT-JEAN;La Traboule Saint-Jean;Café-restaurant;178 grande rue de la Croix-Rousse;69120;Vaulx-en-Velin;contact@latraboulesain.test;04 77 83 41 51;2009-05-27
+71111615280988;SAS LA MARMITE DES HALLES;La Marmite des Halles;Traiteur;85 grande rue de la Croix-Rousse;69700;Givors;contact@lamarmitedesha.test;04 71 62 55 95;2012-12-02
+75758441986652;SAS LE CANUT SUD;Le Canut Sud;Traiteur;75 rue de la République;69250;Neuville-sur-Saône;contact@lecanutsud.test;04 74 20 54 66;2001-12-16
+53462475107991;SAS L'ATELIER D'AINAY;L'Atelier d'Ainay;Bar;19 cours Émile Zola;69600;Oullins;contact@latelierdainay.test;04 73 74 43 26;2007-02-08
+86239240758181;SAS LA COCOTTE GOURMAND;La Cocotte Gourmand;Traiteur;73 quai Saint-Antoine;69250;Neuville-sur-Saône;contact@lacocottegourm.test;04 72 44 67 75;1994-07-03
+74648877190659;SAS L'AUBERGE DU PORT;L'Auberge du Port;Traiteur;65 rue de la République;69330;Meyzieu;contact@laubergeduport.test;04 71 39 96 83;2022-01-25
+21727155188442;SAS LE CANUT DU PORT;Le Canut du Port;Restaurant gastronomique;180 grande rue de la Croix-Rousse;69500;Bron;contact@lecanutduport.test;04 72 56 75 38;1992-04-26
+71093248086131;SAS L'AUBERGE SUD;L'Auberge Sud;Traiteur;119 quai Saint-Antoine;69300;Caluire-et-Cuire;contact@laubergesud.test;04 72 73 47 75;2002-07-27
+43161172400504;SAS LE PLATANE LUMIÈRE;Le Platane Lumière;Brasserie;92 rue Garibaldi;69120;Vaulx-en-Velin;contact@leplatanelumiè.test;04 76 28 41 77;2011-10-22
+12646471543799;SAS LA BRASSERIE DES HALLES;La Brasserie des Halles;Traiteur;51 rue du Bœuf;69500;Bron;contact@labrasseriedes.test;04 71 27 48 10;2010-06-27
+74225790507236;SAS LA BRIOCHE DES HALLES;La Brioche des Halles;Bouchon lyonnais;144 cours Émile Zola;69700;Givors;contact@labriochedesha.test;04 77 62 97 72;2011-12-27
+28922680182422;SAS CHEZ MARCEL DU PARC;Chez Marcel du Parc;Restaurant gastronomique;83 quai Rambaud;69800;Saint-Priest;contact@chezmarceldupa.test;04 73 54 76 46;1990-05-07
+27874296717565;SAS LE PETIT ZINC;Le Petit Zinc;Traiteur;83 grande rue de la Croix-Rousse;69700;Givors;contact@lepetitzinc.test;04 71 30 52 62;2016-05-22
+60953962185188;SAS LA TERRASSE DE BELLECOUR;La Terrasse de Bellecour;Hôtel;130 rue Victor Hugo;69009;Lyon;contact@laterrassedebe.test;04 78 12 59 70;1987-11-13
+70728679087406;SAS LE BOUCHON GOURMAND;Le Bouchon Gourmand;Restaurant gastronomique;66 boulevard des Brotteaux;69400;Villefranche-sur-Saône;contact@lebouchongourm.test;04 70 37 84 19;1987-07-12
+40165820297021;SAS LE BELVÉDÈRE DES TERREAUX;Le Belvédère des Terreaux;Bar;61 rue Victor Hugo;69400;Villefranche-sur-Saône;contact@lebelvédèredes.test;04 75 56 59 82;1987-10-05
+57871331509839;SAS LA COCOTTE LUMIÈRE;La Cocotte Lumière;Traiteur;57 rue de la République;69200;Vénissieux;contact@lacocottelumiè.test;04 71 90 17 39;1989-01-28
+38578652785854;SAS LA TERRASSE GOURMAND;La Terrasse Gourmand;Restaurant;157 rue du Bœuf;69330;Meyzieu;contact@laterrassegour.test;04 73 41 45 81;2004-04-10
+90340438427978;SAS CHEZ PAULETTE DU PORT;Chez Paulette du Port;Restaurant gastronomique;131 quai Saint-Antoine;69800;Saint-Priest;contact@chezpaulettedu.test;04 79 24 44 79;2008-09-27
+01965569816934;SAS LE PETIT ZINC DE BELLECOUR;Le Petit Zinc de Bellecour;Bouchon lyonnais;12 quai Rambaud;69500;Bron;contact@lepetitzincdeb.test;04 76 10 76 78;1997-06-14
+17426841459332;SAS LA TABLE LUMIÈRE;La Table Lumière;Hôtel;123 rue Mercière;69400;Villefranche-sur-Saône;contact@latablelumière.test;04 77 87 57 63;2020-08-25
+27743487347143;SAS LA BRIOCHE SAINT-JEAN;La Brioche Saint-Jean;Café-restaurant;70 rue Garibaldi;69800;Saint-Priest;contact@labriochesaint.test;04 75 79 20 27;1994-04-13
+12545738757177;SAS LE GALET DU PORT;Le Galet du Port;Traiteur;82 quai Saint-Antoine;69100;Villeurbanne;contact@legaletduport.test;04 74 15 24 12;2006-11-04
+78774701687339;SAS LE CANUT DES HALLES;Le Canut des Halles;;91 rue de la République;69400;Villefranche-sur-Saône;contact@lecanutdeshall.test;04 70 46 73 86;2015-05-18
+07844736471027;SAS LE BELVÉDÈRE LUMIÈRE;Le Belvédère Lumière;Café-restaurant;107 rue du Bœuf;69200;Vénissieux;contact@lebelvédèrelum.test;04 77 36 53 87;1994-06-28
+51612275304637;SAS LE GALET GOURMAND;  Le Galet Gourmand  ;Café-restaurant;69 rue Garibaldi;69330;Meyzieu;contact@legaletgourman.test;04 74 84 83 11;2001-11-12
+62118233984546;SAS LE COMPTOIR GOURMAND;Le Comptoir Gourmand;Traiteur;21 rue Garibaldi;69500;Bron;contact@lecomptoirgour.test;04 76 68 82 41;1999-05-22
+34540193802620;SAS LA BRASSERIE LUMIÈRE;La Brasserie Lumière;Restaurant gastronomique;102 rue Victor Hugo;69600;Oullins;contact@labrasserielum.test;04 77 33 47 14;1985-05-19
+58957829114678;SAS LA BRASSERIE;La Brasserie;Hôtel;106 rue Victor Hugo;69300;Caluire-et-Cuire;contact@labrasserie.test;04 76 83 19 26;2005-11-03
+97968868058911;SAS LE BOUCHON SAINT-JEAN;Le Bouchon Saint-Jean;Café-restaurant;64 grande rue de la Croix-Rousse;69250;Neuville-sur-Saône;contact@lebouchonsaint.test;04 75 31 92 88;1987-10-21
+49190586518506;SAS LE GRAND HÔTEL SUD;Le Grand Hôtel Sud;Hôtel;126 quai Saint-Antoine;69400;Villefranche-sur-Saône;contact@legrandhôtelsu.test;04 76 56 91 68;1994-07-06
+43524082400842;SAS LE GRAND HÔTEL D'AINAY;Le Grand Hôtel d'Ainay;Traiteur;164 boulevard des Brotteaux;69500;Bron;contact@legrandhôtelda.test;04 77 23 11 83;2003-08-16
+98373540331739;SAS LE BOUCHON D'AINAY;Le Bouchon d'Ainay;Restaurant;53 place des Terreaux;69120;Vaulx-en-Velin;contact@lebouchondaina.test;04 73 80 51 46;2009-08-18
+50533158692322;SAS LA TABLE DE BELLECOUR;La Table de Bellecour;Bouchon lyonnais;106 rue de la République;69600;Oullins;contact@latabledebelle.test;04 72 52 62 95;2000-05-06
+12513412528669;SAS LE BELVÉDÈRE & CO;Le Belvédère & Co;Traiteur;36 rue Paul Bert;69330;Meyzieu;contact@lebelvédèreco.test;04 76 64 33 72;2025-09-23
+09788208121913;SAS LA TRABOULE;La Traboule;Restaurant;104 quai Saint-Antoine;69400;Villefranche-sur-Saône;contact@latraboule.test;04 79 41 84 86;1987-10-03
+33942104709521;SAS LE BELVÉDÈRE DU PARC;Le Belvédère du Parc;Hôtel;76 rue Garibaldi;69250;Neuville-sur-Saône;contact@lebelvédèredup.test;+33478123456;2019-06-17
+34471349361832;SAS LE BISTROT;Le Bistrot;Restaurant gastronomique;69 boulevard des Brotteaux;69120;Vaulx-en-Velin;contact@lebistrot.test;04 72 19 17 31;2004-10-24
+06071596966416;SAS LE BOUCHON DES TERREAUX;Le Bouchon des Terreaux;Bar;6 rue Garibaldi;69700;Givors;contact@lebouchondeste.test;04 72 89 68 98;2008-02-14
+96532871012269;SAS LE PETIT ZINC DES TERREAUX;Le Petit Zinc des Terreaux;Traiteur;17 place des Terreaux;69200;Vénissieux;contact@lepetitzincdes.test;04 76 86 69 77;2001-09-28
+82639821465840;SAS LE PLATANE SAINT-JEAN;Le Platane Saint-Jean;Restaurant gastronomique;73 quai Rambaud;69800;Saint-Priest;contact@leplatanesaint.test;04 74 85 84 94;2016-03-15
+47116719022941;SAS CHEZ PAULETTE;Chez Paulette;Bar;64 quai Saint-Antoine;69800;Saint-Priest;CONTACT@CHEZPAULETTE.TEST;04 78 63 87 86;2024-04-25
+34471349361832;SAS LE BISTROT;Le Bistrot;Restaurant gastronomique;69 boulevard des Brotteaux;69120;Vaulx-en-Velin;contact@lebistrot.test;04 78 00 00 00;2004-10-24
+49588879470551;SAS LE BELVÉDÈRE SUD;Le Belvédère Sud;Café-restaurant;107 rue Paul Bert;69300;Caluire-et-Cuire;contact@lebelvédèresud.test;04 74 98 90 13;2023-08-09
+31599965047735;SAS LE GRAND HÔTEL DES TERREAUX;Le Grand Hôtel des Terreaux;Restaurant;142 place des Terreaux;69130;Écully;contact@legrandhôtelde.test;04 76 33 97 84;2009-02-25
+17046226567661;SAS LA BRIOCHE;La Brioche;Brasserie;175 grande rue de la Croix-Rousse;69400;Villefranche-sur-Saône;contact@labrioche.test;04 78 27 93 54;1992-03-18
+84980841241182;SAS CHEZ PAULETTE SAINT-JEAN;Chez Paulette Saint-Jean;Traiteur;70 avenue Jean Jaurès;69130;Écully;contact@chezpaulettesa.test;04 79 36 53 36;2025-05-17
+44550229612018;SAS LE COMPTOIR DES HALLES;Le Comptoir des Halles;Traiteur;56 place des Terreaux;69700;Givors;contact@lecomptoirdesh.test;04 76 68 53 30;2008-05-24
+77694531473799;SAS LE BELVÉDÈRE GOURMAND;Le Belvédère Gourmand;Traiteur;172 place des Terreaux;69003;Lyon 3e;contact@lebelvédèregou.test;04 75 13 73 51;1996-08-07
+15319520585277;SAS LE COMPTOIR DU PARC;Le Comptoir du Parc;Traiteur;162 rue Mercière;69130;Écully;contact@lecomptoirdupa.test;04 72 18 68 14;2003-04-02
+69003432445107;SAS LA TABLE D'AINAY;La Table d'Ainay;Traiteur;111 rue Mercière;69700;Givors;contact@latabledainay.test;04 72 58 78 39;2017-09-27
+91878519108839;SAS LE PLATANE LUMIÈRE;Le Platane Lumière;Hôtel;138 rue Mercière;69160;Tassin-la-Demi-Lune;contact@leplatanelumiè.test;04 72 51 76 66;1992-11-07
+40892687056856;SAS LE GALET DE BELLECOUR;Le Galet de Bellecour;Hôtel;105 rue Mercière;69160;Tassin-la-Demi-Lune;contact@legaletdebelle.test;04 74 58 33 78;2015-04-28
+5146270482814;SAS LA BRIOCHE DE BELLECOUR;La Brioche de Bellecour;Brasserie;156 cours Lafayette;69003;Lyon;contact@labriochedebel.test;04 75 30 79 77;1985-10-11
+03067383028439;SAS L'AUBERGE & CO;L'Auberge & Co;Restaurant;82 rue Paul Bert;69120;Vaulx-en-Velin;contact@laubergeco.test;04 79 96 51 40;2004-03-22

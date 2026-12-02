@@ -1,0 +1,86 @@
+[
+  {
+    "ville": "Lyon",
+    "code_postal": "69001",
+    "lat": 45.764,
+    "lon": 4.8357
+  },
+  {
+    "ville": "Villeurbanne",
+    "code_postal": "69100",
+    "lat": 45.7719,
+    "lon": 4.8902
+  },
+  {
+    "ville": "Caluire-et-Cuire",
+    "code_postal": "69300",
+    "lat": 45.7953,
+    "lon": 4.8466
+  },
+  {
+    "ville": "Vénissieux",
+    "code_postal": "69200",
+    "lat": 45.6975,
+    "lon": 4.8867
+  },
+  {
+    "ville": "Bron",
+    "code_postal": "69500",
+    "lat": 45.7386,
+    "lon": 4.9136
+  },
+  {
+    "ville": "Écully",
+    "code_postal": "69130",
+    "lat": 45.7744,
+    "lon": 4.7775
+  },
+  {
+    "ville": "Oullins",
+    "code_postal": "69600",
+    "lat": 45.7146,
+    "lon": 4.8075
+  },
+  {
+    "ville": "Saint-Priest",
+    "code_postal": "69800",
+    "lat": 45.696,
+    "lon": 4.944
+  },
+  {
+    "ville": "Tassin-la-Demi-Lune",
+    "code_postal": "69160",
+    "lat": 45.7636,
+    "lon": 4.78
+  },
+  {
+    "ville": "Vaulx-en-Velin",
+    "code_postal": "69120",
+    "lat": 45.7781,
+    "lon": 4.9225
+  },
+  {
+    "ville": "Givors",
+    "code_postal": "69700",
+    "lat": 45.5906,
+    "lon": 4.7689
+  },
+  {
+    "ville": "Villefranche-sur-Saône",
+    "code_postal": "69400",
+    "lat": 45.9899,
+    "lon": 4.7186
+  },
+  {
+    "ville": "Neuville-sur-Saône",
+    "code_postal": "69250",
+    "lat": 45.8762,
+    "lon": 4.8411
+  },
+  {
+    "ville": "Meyzieu",
+    "code_postal": "69330",
+    "lat": 45.7667,
+    "lon": 5.0036
+  }
+]

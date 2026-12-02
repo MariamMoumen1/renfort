@@ -1,0 +1,67 @@
+{
+  "version": "2026-11",
+  "devise": "EUR",
+  "note": "taux_plancher = taux horaire brut minimum accepté par RENFORT (RM-06)",
+  "postes": [
+    {
+      "code": "serveur",
+      "libelle": "Serveur / Serveuse",
+      "taux_plancher": 12.5
+    },
+    {
+      "code": "chef_de_rang",
+      "libelle": "Chef de rang",
+      "taux_plancher": 13.5
+    },
+    {
+      "code": "commis_cuisine",
+      "libelle": "Commis de cuisine",
+      "taux_plancher": 12.5
+    },
+    {
+      "code": "cuisinier",
+      "libelle": "Cuisinier / Cuisinière",
+      "taux_plancher": 14.0
+    },
+    {
+      "code": "plongeur",
+      "libelle": "Plongeur / Plongeuse",
+      "taux_plancher": 12.0
+    },
+    {
+      "code": "barman",
+      "libelle": "Barman / Barmaid",
+      "taux_plancher": 13.0
+    },
+    {
+      "code": "receptionniste",
+      "libelle": "Réceptionniste",
+      "taux_plancher": 13.0
+    },
+    {
+      "code": "veilleur_nuit",
+      "libelle": "Veilleur de nuit",
+      "taux_plancher": 13.0
+    },
+    {
+      "code": "femme_chambre",
+      "libelle": "Valet / Femme de chambre",
+      "taux_plancher": 12.2
+    },
+    {
+      "code": "maitre_hotel",
+      "libelle": "Maître d'hôtel",
+      "taux_plancher": 15.5
+    },
+    {
+      "code": "runner",
+      "libelle": "Runner",
+      "taux_plancher": 12.0
+    },
+    {
+      "code": "traiteur_service",
+      "libelle": "Serveur événementiel traiteur",
+      "taux_plancher": 13.0
+    }
+  ]
+}

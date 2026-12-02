@@ -1,0 +1,2307 @@
+{
+  "_note": "Extras de démonstration (fictifs). Contient des anomalies volontaires à détecter.",
+  "extras": [
+    {
+      "ref": "EXT-001",
+      "prenom": "Inès",
+      "nom": "Mercier",
+      "email": "inès.mercier1@mail.test",
+      "telephone": "06 39 64 93 21",
+      "date_naissance": "1989-12-04",
+      "ville": "Caluire-et-Cuire",
+      "rayon_km": 5,
+      "postes": [
+        "veilleur_nuit"
+      ],
+      "experience_annees": 2,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "mardi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "11:00",
+          "fin": "23:00"
+        }
+      ],
+      "consentement_cgu": "2026-03-19T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-002",
+      "prenom": "Hugo",
+      "nom": "Rousseau",
+      "email": "hugo.rousseau2@mail.test",
+      "telephone": "06 48 27 58 27",
+      "date_naissance": "1998-11-22",
+      "ville": "Givors",
+      "rayon_km": 10,
+      "postes": [
+        "femme_chambre"
+      ],
+      "experience_annees": 0,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "11:00",
+          "fin": "23:00"
+        }
+      ],
+      "consentement_cgu": "2026-10-21T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-003",
+      "prenom": "Lucas",
+      "nom": "Lambert",
+      "email": "lucas.lambert3@mail.test",
+      "telephone": "06 59 54 64 50",
+      "date_naissance": "1983-03-08",
+      "ville": "Écully",
+      "rayon_km": 15,
+      "postes": [
+        "chef_de_rang",
+        "cuisinier",
+        "femme_chambre"
+      ],
+      "experience_annees": 9,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mardi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "07:00",
+          "fin": "15:00"
+        }
+      ],
+      "consentement_cgu": "2026-01-28T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-004",
+      "prenom": "Louis",
+      "nom": "Nguyen",
+      "email": "louis.nguyen4@mail.test",
+      "telephone": "06 91 86 19 77",
+      "date_naissance": "1983-01-12",
+      "ville": "Bron",
+      "rayon_km": 15,
+      "postes": [
+        "receptionniste"
+      ],
+      "experience_annees": 13,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "mardi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "17:00",
+          "fin": "01:00"
+        }
+      ],
+      "consentement_cgu": "2026-06-18T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-005",
+      "prenom": "Enzo",
+      "nom": "Simon",
+      "email": "enzo.simon5@mail.test",
+      "telephone": "06 90 74 63 64",
+      "date_naissance": "2000-12-13",
+      "ville": "Neuville-sur-Saône",
+      "rayon_km": 5,
+      "postes": [
+        "femme_chambre",
+        "traiteur_service",
+        "maitre_hotel"
+      ],
+      "experience_annees": 4,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mercredi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "11:00",
+          "fin": "23:00"
+        }
+      ],
+      "consentement_cgu": "2026-05-03T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-006",
+      "prenom": "Nathan",
+      "nom": "Dubois",
+      "email": "nathan.dubois6@mail.test",
+      "telephone": "06 65 24 68 88",
+      "date_naissance": "1983-10-02",
+      "ville": "Tassin-la-Demi-Lune",
+      "rayon_km": 15,
+      "postes": [
+        "traiteur_service",
+        "runner",
+        "commis_cuisine"
+      ],
+      "experience_annees": 3,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mardi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "07:00",
+          "fin": "15:00"
+        }
+      ],
+      "consentement_cgu": "2026-01-23T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-007",
+      "prenom": "Chloé",
+      "nom": "Mercier",
+      "email": "chloe.mercier7@mail.test",
+      "telephone": "06 52 64 44 77",
+      "date_naissance": "1980-02-09",
+      "ville": "Lyon",
+      "rayon_km": 30,
+      "postes": [
+        "chef_de_rang",
+        "veilleur_nuit",
+        "runner"
+      ],
+      "experience_annees": 11,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "mardi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "07:00",
+          "fin": "15:00"
+        }
+      ],
+      "consentement_cgu": "2026-01-16T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-008",
+      "prenom": "Louis",
+      "nom": "Muller",
+      "email": "louis.muller8@mail.test",
+      "telephone": "06 32 14 80 93",
+      "date_naissance": "2010-04-12",
+      "ville": "Caluire-et-Cuire",
+      "rayon_km": 15,
+      "postes": [
+        "receptionniste"
+      ],
+      "experience_annees": 10,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "10:00",
+          "fin": "16:00"
+        }
+      ],
+      "consentement_cgu": "2026-05-27T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-009",
+      "prenom": "Camille",
+      "nom": "Muller",
+      "email": "camille.muller9@mail.test",
+      "telephone": "06 49 51 21 80",
+      "date_naissance": "1977-08-01",
+      "ville": "Écully",
+      "rayon_km": 15,
+      "postes": [
+        "plongeur"
+      ],
+      "experience_annees": 9,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "mardi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "17:00",
+          "fin": "01:00"
+        }
+      ],
+      "consentement_cgu": "2026-10-08T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-010",
+      "prenom": "Jade",
+      "nom": "Girard",
+      "email": "jade.girard10@mail.test",
+      "telephone": "06 52 10 94 58",
+      "date_naissance": "2001-12-24",
+      "ville": "Vaulx-en-Velin",
+      "rayon_km": 15,
+      "postes": [
+        "cuisinier"
+      ],
+      "experience_annees": 7,
+      "disponibilites_hebdo": [
+        {
+          "jour": "jeudi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "07:00",
+          "fin": "15:00"
+        }
+      ],
+      "consentement_cgu": "2026-07-16T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-011",
+      "prenom": "Yanis",
+      "nom": "Laurent",
+      "email": "yanis.laurent11@mail.test",
+      "telephone": "06 17 65 94 26",
+      "date_naissance": "1987-04-10",
+      "ville": "Villefranche-sur-Saône",
+      "rayon_km": 15,
+      "postes": [
+        "receptionniste",
+        "barman"
+      ],
+      "experience_annees": 10,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "18:00",
+          "fin": "00:00"
+        }
+      ],
+      "consentement_cgu": "2026-08-09T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-012",
+      "prenom": "Hugo",
+      "nom": "Dubois",
+      "email": "hugo.dubois12@mail.test",
+      "telephone": "06 43 25 21 30",
+      "date_naissance": "1978-11-10",
+      "ville": "Vénissieux",
+      "rayon_km": 30,
+      "postes": [
+        "cuisinier"
+      ],
+      "experience_annees": 10,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mercredi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "17:00",
+          "fin": "01:00"
+        }
+      ],
+      "consentement_cgu": "2026-03-03T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-013",
+      "prenom": "Clara",
+      "nom": "Lefèvre",
+      "email": "clara.lefèvre13@mail.test",
+      "telephone": "06 27 25 11 17",
+      "date_naissance": "1995-04-05",
+      "ville": "Écully",
+      "rayon_km": 10,
+      "postes": [
+        "barman",
+        "runner"
+      ],
+      "experience_annees": 2,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "mardi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "07:00",
+          "fin": "15:00"
+        }
+      ],
+      "consentement_cgu": "2026-10-19T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-014",
+      "prenom": "Sarah",
+      "nom": "Dubois",
+      "email": "sarah.dubois14@mail.test",
+      "telephone": "06 97 64 32 55",
+      "date_naissance": "1974-04-06",
+      "ville": "Lyon",
+      "rayon_km": 15,
+      "postes": [
+        "veilleur_nuit",
+        "commis_cuisine"
+      ],
+      "experience_annees": 1,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "17:00",
+          "fin": "01:00"
+        }
+      ],
+      "consentement_cgu": "2026-10-20T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-015",
+      "prenom": "Maxime",
+      "nom": "Lefèvre",
+      "email": "maxime.lefèvre15@mail.test",
+      "telephone": "06 55 71 79 72",
+      "date_naissance": "1988-06-19",
+      "ville": "Givors",
+      "rayon_km": 30,
+      "postes": [
+        "receptionniste",
+        "plongeur"
+      ],
+      "experience_annees": 5,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "mardi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "18:00",
+          "fin": "00:00"
+        }
+      ],
+      "consentement_cgu": "2026-01-11T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-016",
+      "prenom": "Maxime",
+      "nom": "Lefèvre",
+      "email": "maxime.lefèvre16@mail.test",
+      "telephone": "06 38 83 59 55",
+      "date_naissance": "1987-03-06",
+      "ville": "Lyon",
+      "rayon_km": 10,
+      "postes": [
+        "barman",
+        "traiteur_service",
+        "maitre_hotel"
+      ],
+      "experience_annees": 0,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "mardi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "07:00",
+          "fin": "15:00"
+        }
+      ],
+      "consentement_cgu": "2026-06-19T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-017",
+      "prenom": "Zoé",
+      "nom": "Laurent",
+      "email": "zoe.laurent17@mail.test",
+      "telephone": "06 71 10 52 88",
+      "date_naissance": "1982-04-26",
+      "ville": "Vaulx-en-Velin",
+      "rayon_km": 10,
+      "postes": [
+        "traiteur_service",
+        "commis_cuisine"
+      ],
+      "experience_annees": 10,
+      "disponibilites_hebdo": [
+        {
+          "jour": "jeudi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "18:00",
+          "fin": "00:00"
+        }
+      ],
+      "consentement_cgu": "2026-01-01T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-018",
+      "prenom": "Chloé",
+      "nom": "Muller",
+      "email": "chloe.muller18@mail.test",
+      "telephone": "06 27 30 65 91",
+      "date_naissance": "1979-08-21",
+      "ville": "Villefranche-sur-Saône",
+      "rayon_km": 15,
+      "postes": [
+        "traiteur_service"
+      ],
+      "experience_annees": 11,
+      "disponibilites_hebdo": [
+        {
+          "jour": "vendredi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "11:00",
+          "fin": "23:00"
+        }
+      ],
+      "consentement_cgu": "2026-04-22T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-019",
+      "prenom": "Zoé",
+      "nom": "Simon",
+      "email": "zoe.simon19@mail.test",
+      "telephone": "06 50 88 38 91",
+      "date_naissance": "1989-10-04",
+      "ville": "Oullins",
+      "rayon_km": 20,
+      "postes": [
+        "barman"
+      ],
+      "experience_annees": 2,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mardi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "18:00",
+          "fin": "00:00"
+        }
+      ],
+      "consentement_cgu": "2026-04-12T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-020",
+      "prenom": "Léa",
+      "nom": "Simon",
+      "email": "louis.nguyen4@mail.test",
+      "telephone": "06 10 16 59 66",
+      "date_naissance": "1975-12-14",
+      "ville": "Givors",
+      "rayon_km": 10,
+      "postes": [
+        "veilleur_nuit",
+        "receptionniste"
+      ],
+      "experience_annees": 11,
+      "disponibilites_hebdo": [
+        {
+          "jour": "jeudi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "07:00",
+          "fin": "15:00"
+        }
+      ],
+      "consentement_cgu": "2026-09-13T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-021",
+      "prenom": "Mehdi",
+      "nom": "Fontaine",
+      "email": "mehdi.fontaine21@mail.test",
+      "telephone": "06 58 30 19 80",
+      "date_naissance": "2006-02-11",
+      "ville": "Neuville-sur-Saône",
+      "rayon_km": 30,
+      "postes": [
+        "veilleur_nuit",
+        "serveur",
+        "receptionniste"
+      ],
+      "experience_annees": 5,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mercredi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "10:00",
+          "fin": "16:00"
+        }
+      ],
+      "consentement_cgu": "2026-10-14T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-022",
+      "prenom": "Lucas",
+      "nom": "Bernard",
+      "email": "lucas.bernard22@mail.test",
+      "telephone": "06 80 72 29 16",
+      "date_naissance": "1991-06-01",
+      "ville": "Villeurbanne",
+      "rayon_km": 20,
+      "postes": [
+        "plongeur"
+      ],
+      "experience_annees": 15,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "mardi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "18:00",
+          "fin": "00:00"
+        }
+      ],
+      "consentement_cgu": "2026-04-04T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-023",
+      "prenom": "Lina",
+      "nom": "Michel",
+      "email": "lina.michel23@mail.test",
+      "telephone": "06 57 33 67 15",
+      "date_naissance": "1988-05-15",
+      "ville": "Caluire-et-Cuire",
+      "rayon_km": 20,
+      "postes": [
+        "cuisinier",
+        "plongeur"
+      ],
+      "experience_annees": 1,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mardi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "11:00",
+          "fin": "23:00"
+        }
+      ],
+      "consentement_cgu": "2026-03-25T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-024",
+      "prenom": "Clara",
+      "nom": "Nguyen",
+      "email": "clara.nguyen24@mail.test",
+      "telephone": "06 97 70 83 40",
+      "date_naissance": "1975-08-10",
+      "ville": "Villeurbanne",
+      "rayon_km": 5,
+      "postes": [
+        "traiteur_service",
+        "serveur"
+      ],
+      "experience_annees": 4,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mercredi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "18:00",
+          "fin": "00:00"
+        }
+      ],
+      "consentement_cgu": "2026-02-25T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-025",
+      "prenom": "Jade",
+      "nom": "Simon",
+      "email": "jade.simon25@mail.test",
+      "telephone": "06 60 80 51 45",
+      "date_naissance": "1983-09-15",
+      "ville": "Caluire-et-Cuire",
+      "rayon_km": 5,
+      "postes": [
+        "maitre_hotel",
+        "traiteur_service",
+        "femme_chambre"
+      ],
+      "experience_annees": 13,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mardi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "18:00",
+          "fin": "00:00"
+        }
+      ],
+      "consentement_cgu": "2026-02-14T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-026",
+      "prenom": "Chloé",
+      "nom": "Laurent",
+      "email": "chloe.laurent26@mail.test",
+      "telephone": "06 83 87 70 14",
+      "date_naissance": "1976-03-09",
+      "ville": "Vaulx-en-Velin",
+      "rayon_km": 20,
+      "postes": [
+        "maitre_hotel"
+      ],
+      "experience_annees": 12,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mercredi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "17:00",
+          "fin": "01:00"
+        }
+      ],
+      "consentement_cgu": "2026-01-13T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-027",
+      "prenom": "Eva",
+      "nom": "Fournier",
+      "email": "eva.fournier27@mail.test",
+      "telephone": "06 39 27 48 66",
+      "date_naissance": "1985-06-09",
+      "ville": "Villefranche-sur-Saône",
+      "rayon_km": 20,
+      "postes": [
+        "runner",
+        "chef_de_rang",
+        "cuisinier",
+        "sommelier"
+      ],
+      "experience_annees": 14,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "17:00",
+          "fin": "01:00"
+        }
+      ],
+      "consentement_cgu": "2026-04-27T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-028",
+      "prenom": "Adam",
+      "nom": "Blanc",
+      "email": "adam.blanc28@mail.test",
+      "telephone": "06 35 17 41 14",
+      "date_naissance": "2003-08-02",
+      "ville": "Saint-Priest",
+      "rayon_km": 15,
+      "postes": [
+        "cuisinier",
+        "plongeur",
+        "barman"
+      ],
+      "experience_annees": 14,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mercredi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "10:00",
+          "fin": "16:00"
+        }
+      ],
+      "consentement_cgu": "2026-09-13T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-029",
+      "prenom": "Nora",
+      "nom": "Moreau",
+      "email": "nora.moreau29@mail.test",
+      "telephone": "06 46 13 59 16",
+      "date_naissance": "1971-03-28",
+      "ville": "Givors",
+      "rayon_km": 30,
+      "postes": [
+        "cuisinier"
+      ],
+      "experience_annees": 7,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "07:00",
+          "fin": "15:00"
+        }
+      ],
+      "consentement_cgu": "2026-04-09T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-030",
+      "prenom": "Nora",
+      "nom": "Dupont",
+      "email": "nora.dupont30@mail.test",
+      "telephone": "06 87 49 92 45",
+      "date_naissance": "1971-07-13",
+      "ville": "Tassin-la-Demi-Lune",
+      "rayon_km": 15,
+      "postes": [
+        "plongeur",
+        "cuisinier"
+      ],
+      "experience_annees": 14,
+      "disponibilites_hebdo": [
+        {
+          "jour": "jeudi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "11:00",
+          "fin": "23:00"
+        }
+      ],
+      "consentement_cgu": "2026-05-22T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-031",
+      "prenom": "Emma",
+      "nom": "Chevalier",
+      "email": "emma.chevalier31@mail.test",
+      "telephone": "06 45 43 93 93",
+      "date_naissance": "1976-05-07",
+      "ville": "Oullins",
+      "rayon_km": 10,
+      "postes": [
+        "cuisinier",
+        "serveur",
+        "maitre_hotel"
+      ],
+      "experience_annees": 12,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "11:00",
+          "fin": "23:00"
+        }
+      ],
+      "consentement_cgu": "2026-06-22T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-032",
+      "prenom": "Chloé",
+      "nom": "Blanc",
+      "email": "chloe.blanc32@mail.test",
+      "telephone": "06 97 78 91 70",
+      "date_naissance": "2001-11-12",
+      "ville": "Lyon",
+      "rayon_km": 30,
+      "postes": [
+        "commis_cuisine",
+        "runner"
+      ],
+      "experience_annees": 5,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mardi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "10:00",
+          "fin": "16:00"
+        }
+      ],
+      "consentement_cgu": "2026-05-04T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-033",
+      "prenom": "Théo",
+      "nom": "Laurent",
+      "email": "theo.laurent33@mail.test",
+      "telephone": "06 49 63 52 57",
+      "date_naissance": "1986-05-19",
+      "ville": "Villefranche-sur-Saône",
+      "rayon_km": 15,
+      "postes": [
+        "chef_de_rang",
+        "veilleur_nuit"
+      ],
+      "experience_annees": 1,
+      "disponibilites_hebdo": [
+        {
+          "jour": "dimanche",
+          "debut": "10:00",
+          "fin": "16:00"
+        }
+      ],
+      "consentement_cgu": "2026-10-19T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-034",
+      "prenom": "Maxime",
+      "nom": "Dubois",
+      "email": "maxime.dubois34@mail.test",
+      "telephone": "06 28 50 33 20",
+      "date_naissance": "1982-08-11",
+      "ville": "Saint-Priest",
+      "rayon_km": -10,
+      "postes": [
+        "runner",
+        "serveur"
+      ],
+      "experience_annees": 0,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "mardi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "18:00",
+          "fin": "00:00"
+        }
+      ],
+      "consentement_cgu": "2026-08-09T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-035",
+      "prenom": "Inès",
+      "nom": "Guerin",
+      "email": "inès.guerin35@mail.test",
+      "telephone": "06 11 51 77 34",
+      "date_naissance": "1980-01-22",
+      "ville": "Neuville-sur-Saône",
+      "rayon_km": 5,
+      "postes": [
+        "traiteur_service",
+        "cuisinier",
+        "runner"
+      ],
+      "experience_annees": 11,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mardi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "11:00",
+          "fin": "23:00"
+        }
+      ],
+      "consentement_cgu": "2026-05-05T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-036",
+      "prenom": "Mehdi",
+      "nom": "Bonnet",
+      "email": "mehdi.bonnet36@mail.test",
+      "telephone": "06 31 61 12 39",
+      "date_naissance": "1989-04-24",
+      "ville": "Tassin-la-Demi-Lune",
+      "rayon_km": 10,
+      "postes": [
+        "traiteur_service"
+      ],
+      "experience_annees": 0,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "mardi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "10:00",
+          "fin": "16:00"
+        }
+      ],
+      "consentement_cgu": "2026-10-17T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-037",
+      "prenom": "Lucas",
+      "nom": "Moreau",
+      "email": "lucas.moreau37@mail.test",
+      "telephone": "06 63 66 58 25",
+      "date_naissance": "1972-09-09",
+      "ville": "Écully",
+      "rayon_km": 20,
+      "postes": [
+        "commis_cuisine",
+        "cuisinier",
+        "serveur"
+      ],
+      "experience_annees": 9,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "07:00",
+          "fin": "15:00"
+        }
+      ],
+      "consentement_cgu": "2026-07-22T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-038",
+      "prenom": "Mehdi",
+      "nom": "Nguyen",
+      "email": "mehdi.nguyen38@mail.test",
+      "telephone": "06 35 43 76 35",
+      "date_naissance": "1987-06-23",
+      "ville": "Tassin-la-Demi-Lune",
+      "rayon_km": 20,
+      "postes": [
+        "commis_cuisine",
+        "serveur"
+      ],
+      "experience_annees": 15,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mercredi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "18:00",
+          "fin": "00:00"
+        }
+      ],
+      "consentement_cgu": "2026-04-23T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-039",
+      "prenom": "Karim",
+      "nom": "Fontaine",
+      "email": "karim.fontaine39@mail.test",
+      "telephone": "06 42 92 39 68",
+      "date_naissance": "1985-05-09",
+      "ville": "Écully",
+      "rayon_km": 20,
+      "postes": [
+        "chef_de_rang"
+      ],
+      "experience_annees": 5,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "07:00",
+          "fin": "15:00"
+        }
+      ],
+      "consentement_cgu": "2026-01-28T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-040",
+      "prenom": "Nathan",
+      "nom": "Girard",
+      "email": "nathan.girard40@mail.test",
+      "telephone": "06 44 21 57 53",
+      "date_naissance": "1990-03-04",
+      "ville": "Neuville-sur-Saône",
+      "rayon_km": 20,
+      "postes": [
+        "veilleur_nuit",
+        "plongeur"
+      ],
+      "experience_annees": 12,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "mardi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "11:00",
+          "fin": "23:00"
+        }
+      ],
+      "consentement_cgu": "2026-08-26T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-041",
+      "prenom": "Adam",
+      "nom": "Benali",
+      "email": "adam.benali41@mail.test",
+      "telephone": "06 55 88 13 97",
+      "date_naissance": "1980-12-05",
+      "ville": "Neuville-sur-Saône",
+      "rayon_km": 20,
+      "postes": [
+        "chef_de_rang",
+        "receptionniste"
+      ],
+      "experience_annees": 14,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "17:00",
+          "fin": "01:00"
+        }
+      ],
+      "consentement_cgu": "2026-01-03T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-042",
+      "prenom": "Sarah",
+      "nom": "Benali",
+      "email": "sarah.benali42@mail.test",
+      "telephone": "06 53 76 76 98",
+      "date_naissance": "1970-12-20",
+      "ville": "Écully",
+      "rayon_km": 5,
+      "postes": [
+        "runner",
+        "cuisinier"
+      ],
+      "experience_annees": 15,
+      "disponibilites_hebdo": [],
+      "consentement_cgu": null,
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-043",
+      "prenom": "Enzo",
+      "nom": "Benali",
+      "email": "enzo.benali43@mail.test",
+      "telephone": "06 19 72 51 40",
+      "date_naissance": "1979-06-09",
+      "ville": "Oullins",
+      "rayon_km": 5,
+      "postes": [
+        "cuisinier",
+        "femme_chambre",
+        "receptionniste"
+      ],
+      "experience_annees": 12,
+      "disponibilites_hebdo": [
+        {
+          "jour": "jeudi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "17:00",
+          "fin": "01:00"
+        }
+      ],
+      "consentement_cgu": "2026-04-03T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-044",
+      "prenom": "Jade",
+      "nom": "Lambert",
+      "email": "jade.lambert44@mail.test",
+      "telephone": "06 87 89 91 48",
+      "date_naissance": "2006-09-18",
+      "ville": "Neuville-sur-Saône",
+      "rayon_km": 10,
+      "postes": [
+        "runner",
+        "veilleur_nuit",
+        "barman"
+      ],
+      "experience_annees": 11,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "mardi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "07:00",
+          "fin": "15:00"
+        }
+      ],
+      "consentement_cgu": "2026-01-27T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-045",
+      "prenom": "Hugo",
+      "nom": "Lambert",
+      "email": "hugo.lambert45@mail.test",
+      "telephone": "06 47 80 76 57",
+      "date_naissance": "2005-12-04",
+      "ville": "Écully",
+      "rayon_km": 5,
+      "postes": [
+        "veilleur_nuit"
+      ],
+      "experience_annees": 4,
+      "disponibilites_hebdo": [
+        {
+          "jour": "jeudi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "11:00",
+          "fin": "23:00"
+        }
+      ],
+      "consentement_cgu": "2026-07-04T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-046",
+      "prenom": "Sarah",
+      "nom": "Chevalier",
+      "email": "sarah.chevalier46@mail.test",
+      "telephone": "06 74 27 73 10",
+      "date_naissance": "1982-09-24",
+      "ville": "Vénissieux",
+      "rayon_km": 5,
+      "postes": [
+        "receptionniste",
+        "maitre_hotel",
+        "veilleur_nuit"
+      ],
+      "experience_annees": 5,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "mardi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "18:00",
+          "fin": "00:00"
+        }
+      ],
+      "consentement_cgu": "2026-10-06T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-047",
+      "prenom": "Bilal",
+      "nom": "Laurent",
+      "email": "bilal.laurent47@mail.test",
+      "telephone": "06 47 67 27 27",
+      "date_naissance": "1994-07-20",
+      "ville": "Villeurbanne",
+      "rayon_km": 30,
+      "postes": [
+        "traiteur_service",
+        "femme_chambre"
+      ],
+      "experience_annees": 10,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mercredi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "11:00",
+          "fin": "23:00"
+        }
+      ],
+      "consentement_cgu": "2026-09-21T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-048",
+      "prenom": "Inès",
+      "nom": "Michel",
+      "email": "inès.michel48@mail.test",
+      "telephone": "06 84 83 95 63",
+      "date_naissance": "1988-11-24",
+      "ville": "Vénissieux",
+      "rayon_km": 30,
+      "postes": [
+        "receptionniste",
+        "serveur"
+      ],
+      "experience_annees": 3,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mercredi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "11:00",
+          "fin": "23:00"
+        }
+      ],
+      "consentement_cgu": "2026-01-13T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-049",
+      "prenom": "Chloé",
+      "nom": "Bernard",
+      "email": "chloe.bernard49@mail.test",
+      "telephone": "06 23 88 96 81",
+      "date_naissance": "1973-04-24",
+      "ville": "Paris",
+      "rayon_km": 30,
+      "postes": [
+        "cuisinier",
+        "femme_chambre"
+      ],
+      "experience_annees": 9,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "17:00",
+          "fin": "01:00"
+        }
+      ],
+      "consentement_cgu": "2026-01-13T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-050",
+      "prenom": "Manon",
+      "nom": "Dupont",
+      "email": "manon.dupont50@mail.test",
+      "telephone": "06 85 79 87 35",
+      "date_naissance": "1990-12-07",
+      "ville": "Neuville-sur-Saône",
+      "rayon_km": 15,
+      "postes": [
+        "commis_cuisine",
+        "runner"
+      ],
+      "experience_annees": 2,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mardi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "17:00",
+          "fin": "01:00"
+        }
+      ],
+      "consentement_cgu": "2026-03-06T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-051",
+      "prenom": "Bilal",
+      "nom": "Rousseau",
+      "email": "bilal.rousseau51@mail.test",
+      "telephone": "06 51 86 16 90",
+      "date_naissance": "1994-10-27",
+      "ville": "Villeurbanne",
+      "rayon_km": 15,
+      "postes": [
+        "maitre_hotel",
+        "femme_chambre"
+      ],
+      "experience_annees": 11,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "10:00",
+          "fin": "16:00"
+        }
+      ],
+      "consentement_cgu": "2026-02-26T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-052",
+      "prenom": "Clara",
+      "nom": "Fournier",
+      "email": "clara.fournier52@mail.test",
+      "telephone": "06 37 89 77 70",
+      "date_naissance": "1984-09-27",
+      "ville": "Tassin-la-Demi-Lune",
+      "rayon_km": 5,
+      "postes": [
+        "runner"
+      ],
+      "experience_annees": 11,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mardi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "11:00",
+          "fin": "23:00"
+        }
+      ],
+      "consentement_cgu": "2026-08-08T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-053",
+      "prenom": "Eva",
+      "nom": "Benali",
+      "email": "eva.benali53@mail.test",
+      "telephone": "06 57 75 75 67",
+      "date_naissance": "1985-08-02",
+      "ville": "Vaulx-en-Velin",
+      "rayon_km": 15,
+      "postes": [
+        "cuisinier",
+        "barman",
+        "femme_chambre"
+      ],
+      "experience_annees": 2,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mercredi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "18:00",
+          "fin": "00:00"
+        }
+      ],
+      "consentement_cgu": "2026-02-06T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-054",
+      "prenom": "Anaïs",
+      "nom": "Vincent",
+      "email": "anais.vincent54@mail.test",
+      "telephone": "06 97 29 13 68",
+      "date_naissance": "1970-12-11",
+      "ville": "Tassin-la-Demi-Lune",
+      "rayon_km": 5,
+      "postes": [
+        "chef_de_rang"
+      ],
+      "experience_annees": 1,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mardi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "17:00",
+          "fin": "01:00"
+        }
+      ],
+      "consentement_cgu": "2026-03-26T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-055",
+      "prenom": "Sarah",
+      "nom": "Vincent",
+      "email": "sarah.vincent55@mail.test",
+      "telephone": "06 18 84 15 99",
+      "date_naissance": "2006-02-12",
+      "ville": "Villeurbanne",
+      "rayon_km": 30,
+      "postes": [
+        "plongeur"
+      ],
+      "experience_annees": 9,
+      "disponibilites_hebdo": [
+        {
+          "jour": "mercredi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "18:00",
+          "fin": "00:00"
+        }
+      ],
+      "consentement_cgu": "2026-10-03T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-056",
+      "prenom": "Nathan",
+      "nom": "Guerin",
+      "email": "nathan.guerin56@mail.test",
+      "telephone": "06 11 80 81 28",
+      "date_naissance": "1994-02-02",
+      "ville": "Saint-Priest",
+      "rayon_km": 5,
+      "postes": [
+        "maitre_hotel",
+        "receptionniste",
+        "femme_chambre"
+      ],
+      "experience_annees": 2,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "mardi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "11:00",
+          "fin": "23:00"
+        }
+      ],
+      "consentement_cgu": "2026-05-07T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-057",
+      "prenom": "Bilal",
+      "nom": "Blanc",
+      "email": "bilal.blanc57@mail.test",
+      "telephone": "06 69 92 80 19",
+      "date_naissance": "1992-05-22",
+      "ville": "Villefranche-sur-Saône",
+      "rayon_km": 5,
+      "postes": [
+        "chef_de_rang",
+        "cuisinier"
+      ],
+      "experience_annees": 15,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "mardi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "18:00",
+          "fin": "00:00"
+        }
+      ],
+      "consentement_cgu": "2026-06-12T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-058",
+      "prenom": "Chloé",
+      "nom": "Nguyen",
+      "email": "chloe.nguyen58@mail.test",
+      "telephone": "06 64 31 10 50",
+      "date_naissance": "1985-04-26",
+      "ville": "Givors",
+      "rayon_km": 10,
+      "postes": [
+        "traiteur_service",
+        "runner",
+        "receptionniste"
+      ],
+      "experience_annees": 8,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "mardi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "17:00",
+          "fin": "01:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "samedi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "11:00",
+          "fin": "23:00"
+        }
+      ],
+      "consentement_cgu": "2026-06-05T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-059",
+      "prenom": "Enzo",
+      "nom": "Blanc",
+      "email": "enzo.blanc59@mail.test",
+      "telephone": "06 35 43 90 19",
+      "date_naissance": "2000-12-03",
+      "ville": "Écully",
+      "rayon_km": 5,
+      "postes": [
+        "runner",
+        "serveur",
+        "maitre_hotel"
+      ],
+      "experience_annees": 12,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "07:00",
+          "fin": "15:00"
+        },
+        {
+          "jour": "jeudi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "vendredi",
+          "debut": "11:00",
+          "fin": "23:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "18:00",
+          "fin": "00:00"
+        }
+      ],
+      "consentement_cgu": "2026-10-07T10:00:00Z",
+      "statut": "actif"
+    },
+    {
+      "ref": "EXT-060",
+      "prenom": "Karim",
+      "nom": "Bernard",
+      "email": "karim.bernard60@mail.test",
+      "telephone": "06 75 21 60 56",
+      "date_naissance": "1986-09-01",
+      "ville": "Tassin-la-Demi-Lune",
+      "rayon_km": 10,
+      "postes": [
+        "runner",
+        "commis_cuisine",
+        "femme_chambre"
+      ],
+      "experience_annees": 4,
+      "disponibilites_hebdo": [
+        {
+          "jour": "lundi",
+          "debut": "18:00",
+          "fin": "00:00"
+        },
+        {
+          "jour": "mardi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "mercredi",
+          "debut": "10:00",
+          "fin": "16:00"
+        },
+        {
+          "jour": "dimanche",
+          "debut": "18:00",
+          "fin": "00:00"
+        }
+      ],
+      "consentement_cgu": "2026-08-06T10:00:00Z",
+      "statut": "actif"
+    }
+  ]
+}
