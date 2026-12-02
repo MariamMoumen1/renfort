@@ -1,0 +1,22 @@
+{
+  "description": "Régression logistique entraînée par apps/api/ml/entrainer.mjs sur un historique SIMULÉ.",
+  "indicateurs": [
+    "distance_km",
+    "marge_rayon",
+    "experience_annees",
+    "marge_dispo_h",
+    "nb_postes"
+  ],
+  "poids": [
+    -0.103,
+    0.842,
+    0.19287,
+    0.24634,
+    0.15173
+  ],
+  "biais": 0.8819,
+  "qualite": {
+    "precision": 0.84,
+    "auc": 0.837
+  }
+}
