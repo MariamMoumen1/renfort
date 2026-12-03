@@ -1,0 +1,745 @@
+openapi: 3.0.3
+info:
+  title: RENFORT API
+  version: 1.0.0
+  description: |
+    API unique utilisée par l'application mobile Extra, la plateforme web Établissement et le back-office.
+    Document rédigé à partir des contrôleurs NestJS de `apps/api/src`. Les schémas détaillés des corps de requête
+    sont dans les DTO (`*.dto.ts`) : class-validator, champs inconnus rejetés (`whitelist`).
+servers:
+  - url: http://localhost:3000/api/v1
+    description: Développement local
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+  schemas:
+    Erreur:
+      type: object
+      properties:
+        statusCode: { type: integer }
+        message: { oneOf: [ { type: string }, { type: array, items: { type: string } } ] }
+        error: { type: string }
+  responses:
+    NonAuthentifie: { description: Jeton absent ou expiré, content: { application/json: { schema: { $ref: '#/components/schemas/Erreur' } } } }
+    Interdit: { description: Rôle ou permission insuffisant, ou service hors périmètre, content: { application/json: { schema: { $ref: '#/components/schemas/Erreur' } } } }
+    TropDeRequetes: { description: Limite de requêtes dépassée (rate limiting), content: { application/json: { schema: { $ref: '#/components/schemas/Erreur' } } } }
+    Invalide: { description: Données invalides (validation), content: { application/json: { schema: { $ref: '#/components/schemas/Erreur' } } } }
+    Conflit: { description: Règle métier violée (ex. RM-03, RM-04), content: { application/json: { schema: { $ref: '#/components/schemas/Erreur' } } } }
+paths:
+  /public/demandes-acces:
+    post:
+      tags: [Public]
+      summary: "Soumettre une demande d'accès établissement"
+      description: "Accès : public."
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      responses:
+        '201': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+  /auth/etablissement/first-login:
+    post:
+      tags: [Auth]
+      summary: "Étape 1 : code d'accès + email, envoie l'OTP"
+      description: "Accès : public."
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '429': { $ref: '#/components/responses/TropDeRequetes' }
+  /auth/verify-code:
+    post:
+      tags: [Auth]
+      summary: "Vérifier l'OTP (1re connexion ou 2FA)"
+      description: "Accès : public."
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '429': { $ref: '#/components/responses/TropDeRequetes' }
+  /auth/etablissement/set-password:
+    post:
+      tags: [Auth]
+      summary: "Étape 3 : créer le mot de passe"
+      description: "Accès : public."
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '429': { $ref: '#/components/responses/TropDeRequetes' }
+  /auth/login:
+    post:
+      tags: [Auth]
+      summary: "Connexion email + mot de passe (déclenche l'OTP)"
+      description: "Accès : public."
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '429': { $ref: '#/components/responses/TropDeRequetes' }
+  /auth/refresh:
+    post:
+      tags: [Auth]
+      summary: "Renouveler le jeton (rotation du refresh token)"
+      description: "Accès : public."
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '429': { $ref: '#/components/responses/TropDeRequetes' }
+  /auth/logout:
+    post:
+      tags: [Auth]
+      summary: "Déconnexion (révoque le refresh token)"
+      description: "Accès : public."
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+  /auth/me:
+    get:
+      tags: [Auth]
+      summary: "Profil de l'utilisateur connecté"
+      description: "Accès : tout utilisateur connecté."
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /auth/extra/register:
+    post:
+      tags: [Auth extra]
+      summary: "Inscription d'un extra (envoie un code à 6 chiffres)"
+      description: "Accès : public."
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      responses:
+        '201': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '429': { $ref: '#/components/responses/TropDeRequetes' }
+  /auth/extra/verify:
+    post:
+      tags: [Auth extra]
+      summary: "Vérifier l'email de l'extra"
+      description: "Accès : public."
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '429': { $ref: '#/components/responses/TropDeRequetes' }
+  /auth/extra/resend:
+    post:
+      tags: [Auth extra]
+      summary: "Renvoyer le code de vérification"
+      description: "Accès : public."
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '429': { $ref: '#/components/responses/TropDeRequetes' }
+  /auth/extra/login:
+    post:
+      tags: [Auth extra]
+      summary: "Connexion d'un extra"
+      description: "Accès : public."
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '429': { $ref: '#/components/responses/TropDeRequetes' }
+  /admin/demandes-acces:
+    get:
+      tags: [Admin]
+      summary: "Lister les demandes avec rapprochement SIRET et confiance"
+      description: "Accès : admin_renfort."
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /admin/demandes-acces/{id}/valider:
+    post:
+      tags: [Admin]
+      summary: "Valider : crée établissement, gérant et code d'accès (affiché une fois)"
+      description: "Accès : admin_renfort."
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, format: uuid } }
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /admin/demandes-acces/{id}/rejeter:
+    post:
+      tags: [Admin]
+      summary: "Rejeter une demande"
+      description: "Accès : admin_renfort."
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, format: uuid } }
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /admin/demandes-acces/{id}/regenerer-code:
+    post:
+      tags: [Admin]
+      summary: "Régénérer le code d'accès"
+      description: "Accès : admin_renfort."
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, format: uuid } }
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /admin/extras:
+    get:
+      tags: [Admin]
+      summary: "Lister les extras"
+      description: "Accès : admin_renfort."
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /admin/extras/{id}/suspendre:
+    post:
+      tags: [Admin]
+      summary: "Suspendre un extra"
+      description: "Accès : admin_renfort."
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, format: uuid } }
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /admin/extras/{id}/reactiver:
+    post:
+      tags: [Admin]
+      summary: "Réactiver un extra"
+      description: "Accès : admin_renfort."
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, format: uuid } }
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /admin/import/rapport:
+    get:
+      tags: [Admin]
+      summary: "Rapport d'import et anomalies"
+      description: "Accès : admin_renfort."
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /admin/referentiel:
+    get:
+      tags: [Admin]
+      summary: "Référentiel des établissements"
+      description: "Accès : admin_renfort."
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /admin/journal:
+    get:
+      tags: [Admin]
+      summary: "Journal d'audit"
+      description: "Accès : admin_renfort."
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /equipe:
+    get:
+      tags: [Équipe]
+      summary: "Lister managers et services"
+      description: "Accès : gerant."
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /equipe/managers:
+    post:
+      tags: [Équipe]
+      summary: "Créer un manager (permissions + services)"
+      description: "Accès : gerant."
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      security:
+        - bearerAuth: []
+      responses:
+        '201': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /equipe/managers/{id}:
+    patch:
+      tags: [Équipe]
+      summary: "Modifier les droits d'un manager"
+      description: "Accès : gerant."
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, format: uuid } }
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /equipe/managers/{id}/invitation:
+    post:
+      tags: [Équipe]
+      summary: "Renvoyer l'invitation"
+      description: "Accès : gerant."
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, format: uuid } }
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /services:
+    get:
+      tags: [Services]
+      summary: "Lister les services"
+      description: "Accès : gerant, manager."
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+    post:
+      tags: [Services]
+      summary: "Créer un service"
+      description: "Accès : gerant."
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      security:
+        - bearerAuth: []
+      responses:
+        '201': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /services/{id}:
+    delete:
+      tags: [Services]
+      summary: "Supprimer un service"
+      description: "Accès : gerant."
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, format: uuid } }
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /missions:
+    get:
+      tags: [Missions]
+      summary: "Lister les missions (manager : ses services)"
+      description: "Accès : gerant, manager."
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+    post:
+      tags: [Missions]
+      summary: "Publier une mission (RM-01, RM-05, RM-06) ; 403 hors périmètre"
+      description: "Accès : gerant, manager."
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      security:
+        - bearerAuth: []
+      responses:
+        '201': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+        '409': { $ref: '#/components/responses/Conflit' }
+  /missions/apercu:
+    get:
+      tags: [Missions]
+      summary: "Nombre d'extras compatibles pour un poste"
+      description: "Accès : gerant, manager."
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /missions/demo:
+    post:
+      tags: [Missions]
+      summary: "Données de démonstration (désactivé en production)"
+      description: "Accès : gerant."
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /missions/{id}/candidatures:
+    get:
+      tags: [Missions]
+      summary: "Candidatures d'une mission"
+      description: "Accès : gerant, manager."
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, format: uuid } }
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+    post:
+      tags: [Candidatures]
+      summary: "Postuler (RM-02, RM-04) ; extra uniquement"
+      description: "Accès : extra."
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, format: uuid } }
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      security:
+        - bearerAuth: []
+      responses:
+        '201': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+        '409': { $ref: '#/components/responses/Conflit' }
+  /missions/{id}/annulation:
+    patch:
+      tags: [Missions]
+      summary: "Annuler une mission"
+      description: "Accès : gerant, manager."
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, format: uuid } }
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /candidatures/{id}:
+    patch:
+      tags: [Candidatures]
+      summary: "Changer le statut : shortlist, confirmée, refusée (RM-03, RM-04)"
+      description: "Accès : gerant, manager."
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, format: uuid } }
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+        '409': { $ref: '#/components/responses/Conflit' }
+  /historique:
+    get:
+      tags: [Historique]
+      summary: "Historique des missions"
+      description: "Accès : gerant, manager."
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /recherche-extras/referentiels:
+    get:
+      tags: [Recherche]
+      summary: "Filtres disponibles"
+      description: "Accès : gerant, manager."
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /recherche-extras:
+    get:
+      tags: [Recherche]
+      summary: "Rechercher des extras (score de compatibilité)"
+      description: "Accès : gerant, manager."
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /extras/referentiels:
+    get:
+      tags: [Extra]
+      summary: "Postes et villes (menus du profil)"
+      description: "Accès : extra."
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /extras/me:
+    get:
+      tags: [Extra]
+      summary: "Mon profil"
+      description: "Accès : extra."
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+    patch:
+      tags: [Extra]
+      summary: "Modifier mon profil (postes, ville, rayon)"
+      description: "Accès : extra."
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /extras/me/disponibilites:
+    get:
+      tags: [Extra]
+      summary: "Mes disponibilités"
+      description: "Accès : extra."
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+    put:
+      tags: [Extra]
+      summary: "Remplacer mes disponibilités"
+      description: "Accès : extra."
+      requestBody:
+        content:
+          application/json:
+            schema: { type: object, description: Voir le DTO correspondant dans apps/api/src }
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /extras/me/missions-compatibles:
+    get:
+      tags: [Extra]
+      summary: "Missions compatibles (RM-02)"
+      description: "Accès : extra."
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /extras/me/missions/{id}:
+    get:
+      tags: [Extra]
+      summary: "Détail d'une mission"
+      description: "Accès : extra."
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, format: uuid } }
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /extras/me/candidatures:
+    get:
+      tags: [Extra]
+      summary: "Suivi de mes candidatures"
+      description: "Accès : extra."
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /extras/me/photo:
+    post:
+      tags: [Extra]
+      summary: "Envoyer ma photo (JPG, PNG, WebP, 4 Mo max)"
+      description: "Accès : extra."
+      requestBody:
+        content:
+          multipart/form-data:
+            schema: { type: object, properties: { photo: { type: string, format: binary } } }
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+    delete:
+      tags: [Extra]
+      summary: "Retirer ma photo"
+      description: "Accès : extra."
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
+  /extras/photo/{id}:
+    get:
+      tags: [Extra]
+      summary: "Afficher la photo d'un extra"
+      description: "Accès : extra."
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, format: uuid } }
+      security:
+        - bearerAuth: []
+      responses:
+        '200': { description: Succès }
+        '400': { $ref: '#/components/responses/Invalide' }
+        '401': { $ref: '#/components/responses/NonAuthentifie' }
+        '403': { $ref: '#/components/responses/Interdit' }
