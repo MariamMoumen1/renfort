@@ -6,3 +6,5 @@
 
 reports/
 *.tsbuildinfo
+
+uploads/
